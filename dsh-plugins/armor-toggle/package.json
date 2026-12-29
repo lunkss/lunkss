@@ -1,0 +1,33 @@
+{
+  "name": "local-armor-toggle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "破甲开关", "en": "Armor switch" },
+    "icon": "star",
+    "contributes": {
+      "composer.strip": [
+        { "id": "armor-strip", "icon": "star", "panel": "armor-panel" }
+      ],
+      "panels": [
+        {
+          "id": "armor-panel",
+          "title": { "zh": "破甲开关", "en": "Armor switch" },
+          "icon": "star",
+          "placement": ["session.tab", "features", "plugin"]
+        }
+      ]
+    }
+  }
+}
